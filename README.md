@@ -1,8 +1,6 @@
-
-```markdown
 # 🏛️ Project Public Policy — Advanced
 
-**Project Public Policy — Advanced** is a full-stack web platform designed to analyze, visualize, and manage public policy initiatives using a modern and modular architecture.  
+**Project Public Policy — Advanced** is a full-stack web platform designed to analyze, visualize, and manage public policy initiatives using a modern and modular architecture.
 This advanced version is completely rebuilt from scratch, ensuring clean, optimized, and scalable code — without any legacy dependencies or identifiers.
 
 ---
@@ -10,10 +8,11 @@ This advanced version is completely rebuilt from scratch, ensuring clean, optimi
 ## 🚀 Overview
 
 This project provides an interactive dashboard where users can:
-- Explore policies by category, impact, and theme  
-- View analytical insights through visual reports  
-- Import or export policies (CSV, JSON, or ZIP formats)  
-- Download the entire project or data using built-in export APIs  
+
+* Explore policies by category, impact, and theme
+* View analytical insights through visual reports
+* Import or export policies (CSV, JSON, or ZIP formats)
+* Download the entire project or data using built-in export APIs
 
 It’s designed to demonstrate **full-stack development skills** (React + Node.js + Express), **frontend engineering**, **API design**, and **deployment readiness**.
 
@@ -22,7 +21,6 @@ It’s designed to demonstrate **full-stack development skills** (React + Node.j
 ## 🏗️ Architecture
 
 ```
-
 Project_Public_Policy_Advanced/
 │
 ├── frontend/                 # React + Vite + TailwindCSS
@@ -39,61 +37,62 @@ Project_Public_Policy_Advanced/
 │
 ├── README.md
 └── LICENSE
+```
 
-````
-
-**Frontend:** React (Vite)  
-**Backend:** Node.js (Express)  
-**Styling:** Tailwind CSS  
-**Data Handling:** Axios, JSON API  
-**Export Utility:** Archiver for dynamic zip download  
+**Frontend:** React (Vite)
+**Backend:** Node.js (Express)
+**Styling:** Tailwind CSS
+**Data Handling:** Axios, JSON API
+**Export Utility:** Archiver for dynamic zip download
 
 ---
 
 ## ✨ Key Features
 
-✅ **Interactive Policy Dashboard**  
+✅ **Interactive Policy Dashboard**
 View, filter, and explore government or institutional policies in a responsive interface.
 
-✅ **Backend API Integration**  
+✅ **Backend API Integration**
 Fetch dynamic policy data through `/api/policies` endpoint.
 
-✅ **Downloadable Export System**  
+✅ **Downloadable Export System**
 Generate and download the entire project repository as a zip file using `/api/export/zip`.
 
-✅ **Fully Modular Codebase**  
+✅ **Fully Modular Codebase**
 Separated frontend and backend, easy to deploy or extend with a database.
 
-✅ **Developer Ready**  
+✅ **Developer Ready**
 Includes built-in scripts for `dev`, `build`, and `preview` with clear file organization.
 
-✅ **Scalable for AI/ML Integration**  
+✅ **Scalable for AI/ML Integration**
 Can be extended to include analytics modules such as:
-- NLP-based policy summaries  
-- Sentiment or impact scoring  
-- Predictive analytics dashboard  
+
+* NLP-based policy summaries
+* Sentiment or impact scoring
+* Predictive analytics dashboard
 
 ---
 
 ## 🧰 Tech Stack
 
-| Layer | Technology |
-|-------|-------------|
-| **Frontend** | React 18, Vite 5, Tailwind CSS |
-| **Backend** | Node.js 20+, Express 4 |
-| **Utilities** | Axios, Archiver |
-| **Language** | JavaScript (ES6+) |
-| **Package Management** | npm / yarn |
+| Layer                  | Technology                     |
+| ---------------------- | ------------------------------ |
+| **Frontend**           | React 18, Vite 5, Tailwind CSS |
+| **Backend**            | Node.js 20+, Express 4         |
+| **Utilities**          | Axios, Archiver                |
+| **Language**           | JavaScript (ES6+)              |
+| **Package Management** | npm / yarn                     |
 
 ---
 
 ## ⚙️ Installation & Setup
 
 ### 1️⃣ Clone the Repository
+
 ```bash
 git clone https://github.com/yourusername/Project_Public_Policy_Advanced.git
 cd Project_Public_Policy_Advanced
-````
+```
 
 ### 2️⃣ Install Dependencies
 
@@ -175,7 +174,4 @@ You are free to use, modify, and distribute it with attribution.
 **Developed by:** Dhanamurthy
 **Purpose:** Demonstration of advanced full-stack development practices
 
-```
-
 ---
-
